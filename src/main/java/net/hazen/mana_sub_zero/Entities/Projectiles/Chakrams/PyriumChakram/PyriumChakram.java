@@ -1,12 +1,12 @@
 package net.hazen.mana_sub_zero.Entities.Projectiles.Chakrams.PyriumChakram;
 
+import io.redspace.ironslib.soulfire.SoulFireHelper;
 import io.redspace.ironsspellbooks.registries.MobEffectRegistry;
 import net.acetheeldritchking.aces_spell_utils.utils.RibbonHandler;
 import net.acetheeldritchking.aces_spell_utils.vfx.ribbon.ColorRamp;
 import net.acetheeldritchking.aces_spell_utils.vfx.ribbon.Curve;
 import net.acetheeldritchking.aces_spell_utils.vfx.ribbon.Easing;
 import net.acetheeldritchking.aces_spell_utils.vfx.ribbon.RibbonConfig;
-import net.hazen.hazentouvelib.Blocks.SoulFire.SoulFireData;
 import net.hazen.mana_sub_zero.Entities.Projectiles.Chakrams.GeckolibChakram;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.effect.MobEffectInstance;
@@ -63,7 +63,7 @@ public class PyriumChakram extends GeckolibChakram {
 
         if (target.hurt(damageSource, 6.0F)) {
             if (target instanceof LivingEntity livingEntity) {
-                SoulFireData.addSoulFireTicks(livingEntity, 30);
+                SoulFireHelper.igniteSoul(livingEntity, 30);
             }
             this.onHurtEntity(result);
         }

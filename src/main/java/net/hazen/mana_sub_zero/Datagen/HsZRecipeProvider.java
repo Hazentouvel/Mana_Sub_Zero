@@ -73,6 +73,31 @@ public class HsZRecipeProvider extends RecipeProvider {
                 .unlockedBy("has_pyrium_ingot", has(ItemRegistry.PYRIUM_INGOT.get()))
                 .save(recipeOutput, ResourceLocation.fromNamespaceAndPath(ManaSubZero.MOD_ID, "crafting/weapons/pyrium_chakram_duplicate"));
 
+        // Mithril Chakram
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, MsZItemRegistry.MITHRIL_CHAKRAM.get())
+                .pattern("SWS")
+                .pattern("MPM")
+                .pattern("SMS")
+                .define('S', ItemRegistry.ARCANE_INGOT.get())
+                .define('W', ItemRegistry.WEAPON_PARTS.get())
+                .define('P', ItemRegistry.MITHRIL_INGOT.get())
+                .define('M', ItemRegistry.MITHRIL_SCRAP.get())
+                .unlockedBy("has_mithril_ingot", has(ItemRegistry.MITHRIL_INGOT.get()))
+                .save(recipeOutput, ResourceLocation.fromNamespaceAndPath(ManaSubZero.MOD_ID, "crafting/weapons/mithril_chakram"));
+
+        // Mithril Chakram Duplicate Recipe
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, MsZItemRegistry.MITHRIL_CHAKRAM.get(), 2)
+                .pattern("SWS")
+                .pattern("MPM")
+                .pattern("MTM")
+                .define('S', ItemRegistry.ARCANE_INGOT.get())
+                .define('W', ItemRegistry.WEAPON_PARTS.get())
+                .define('T', ItemRegistry.MITHRIL_INGOT.get())
+                .define('P', MsZItemRegistry.MITHRIL_CHAKRAM.get())
+                .define('M', ItemRegistry.MITHRIL_SCRAP.get())
+                .unlockedBy("has_mithril_ingot", has(ItemRegistry.MITHRIL_INGOT.get()))
+                .save(recipeOutput, ResourceLocation.fromNamespaceAndPath(ManaSubZero.MOD_ID, "crafting/weapons/mithril_chakram_duplicate"));
+
         /*
         *** Armor
          */

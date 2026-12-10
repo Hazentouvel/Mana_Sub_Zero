@@ -7,12 +7,14 @@ import io.redspace.ironsspellbooks.render.CinderousRarity;
 import net.hazen.mana_sub_zero.Items.Armor.AbyssalWarlockArmor.AbyssalWarlockArmorItem;
 import net.hazen.mana_sub_zero.Items.Armor.TerribleWarlockArmor.TerribleWarlockArmorItem;
 import net.hazen.mana_sub_zero.Items.Curios.Spellbooks.AbyssalSpellbook;
+import net.hazen.mana_sub_zero.Items.Weapons.Chakrams.MithrilChakram.MithrilChakramItem;
 import net.hazen.mana_sub_zero.MsZUtils.MsZAbilities;
 import net.hazen.mana_sub_zero.Items.Weapons.Chakrams.PyriumChakram.PyriumChakramItem;
 import net.hazen.mana_sub_zero.ManaSubZero;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Rarity;
 import net.minecraft.world.item.component.Unbreakable;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -42,6 +44,14 @@ public class MsZItemRegistry {
                     .stacksTo(6)
                     .component(DataComponents.UNBREAKABLE, new Unbreakable(true))
                     .component(AquamiraeDataComponents.TOOLTIP, ItemTooltip.translate("tooltip.mana_sub_zero.pyrium_chakram"))
+    ));
+
+    public static final DeferredItem<Item> MITHRIL_CHAKRAM = ITEMS.register("mithril_chakram",
+            () -> new MithrilChakramItem(new Item.Properties()
+                    .rarity(Rarity.RARE)
+                    .stacksTo(5)
+                    .component(DataComponents.UNBREAKABLE, new Unbreakable(true))
+                    .component(AquamiraeDataComponents.TOOLTIP, ItemTooltip.translate("tooltip.mana_sub_zero.mithril_chakram"))
     ));
 
 

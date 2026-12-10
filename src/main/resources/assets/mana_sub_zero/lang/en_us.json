@@ -1,7 +1,8 @@
 {
-  "item.mana_sub_zero.mithril_chakram": "Mithril Chakram",
   "item.mana_sub_zero.pyrium_chakram": "Pyrium Chakram",
   "tooltip.mana_sub_zero.pyrium_chakram": "A returning ranged weapon. Stack up to 6 to reduce its throwing cooldown. Inflicts Soul Rend on hit.",
+  "item.mana_sub_zero.mithril_chakram": "Mithril Chakram",
+  "tooltip.mana_sub_zero.mithril_chakram": "A returning ranged weapon. Stack up to 6 to reduce its throwing cooldown. Inflicts Slowness and Weakness on hit.",
 
   "item.mana_sub_zero.abyssal_spellbook": "Abyssal Spellbook",
 
@@ -10,14 +11,16 @@
   "item.mana_sub_zero.terrible_warlock_leggings": "Terrible Warlock Leggings",
   "item.mana_sub_zero.terrible_warlock_boots": "Terrible Warlock Boots",
 
-  "ability.mana_sub_zero.terrible_warlock_armor.full": "",
+  "ability.mana_sub_zero.terrible_warlock_armor.half": "Reduces poison damage taken by 30% and decreases cooldown when hit by 10%",
+  "ability.mana_sub_zero.terrible_warlock_armor.full": "Damage underwater increases by 30%",
 
   "item.mana_sub_zero.abyssal_warlock_helmet": "Abyssal Warlock Helmet",
   "item.mana_sub_zero.abyssal_warlock_chestplate": "Abyssal Warlock Chestplate",
   "item.mana_sub_zero.abyssal_warlock_leggings": "Abyssal Warlock Leggings",
   "item.mana_sub_zero.abyssal_warlock_boots": "Abyssal Warlock Boots",
 
-  "ability.mana_sub_zero.abyssal_warlock_armor.full_helmet": "",
+  "ability.mana_sub_zero.abyssal_warlock_armor.half": "Upon recieving a negative effect, cleanses all negative effects and goes on cooldown for 30 seconds.",
+  "ability.mana_sub_zero.abyssal_warlock_armor.full_helmet": "Knocks back all mobs upon hit with abyssal shards firing out inflicting Armor Shatter 3 for 10 seconds.",
 
   "entity.mana_sub_zero.mithril_chakram": "Mithril Chakram",
   "entity.mana_sub_zero.pyrium_chakram": "Pyrium Chakram",

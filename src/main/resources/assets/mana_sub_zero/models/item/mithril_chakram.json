@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "mana_sub_zero:item/weapons/chakrams/mithril_chakram"
+  }
+}

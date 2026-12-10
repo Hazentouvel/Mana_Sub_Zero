@@ -1,5 +1,6 @@
 package net.hazen.mana_sub_zero.Registries;
 
+import net.hazen.mana_sub_zero.Entities.Projectiles.Chakrams.MithrilChakram.MithrilChakram;
 import net.hazen.mana_sub_zero.Entities.Projectiles.Chakrams.PyriumChakram.PyriumChakram;
 import net.hazen.mana_sub_zero.ManaSubZero;
 import net.minecraft.core.registries.Registries;
@@ -25,6 +26,13 @@ public class MsZEntityRegistry {
                     .sized(1.2F, 0.6F)
                     .clientTrackingRange(64)
                     .build(ResourceLocation.fromNamespaceAndPath(ManaSubZero.MOD_ID, "pyrium_chakram").toString()));
+
+    // Mithril Chakram
+    public static final DeferredHolder<EntityType<?>, EntityType<MithrilChakram>> MITHRIL_CHAKRAM =
+            ENTITIES.register("mithril_chakram", () -> EntityType.Builder.<MithrilChakram>of(MithrilChakram::new, MobCategory.MISC)
+                    .sized(1.2F, 0.6F)
+                    .clientTrackingRange(64)
+                    .build(ResourceLocation.fromNamespaceAndPath(ManaSubZero.MOD_ID, "mithril_chakram").toString()));
 
     public static void register(IEventBus eventBus)
     {

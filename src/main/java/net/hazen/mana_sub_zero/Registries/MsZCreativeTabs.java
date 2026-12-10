@@ -31,6 +31,7 @@ public class MsZCreativeTabs {
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(MsZItemRegistry.ABYSSAL_SPELLBOOK.get());
                         output.accept(MsZItemRegistry.PYRIUM_CHAKRAM.get());
+                        output.accept(MsZItemRegistry.MITHRIL_CHAKRAM.get());
 
                         output.accept(MsZItemRegistry.TERRIBLE_WARLOCK_HELMET.get());
                         output.accept(MsZItemRegistry.TERRIBLE_WARLOCK_CHESTPLATE.get());
